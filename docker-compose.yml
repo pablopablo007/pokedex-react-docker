@@ -1,0 +1,12 @@
+services:
+  pokedex:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        VITE_POKEAPI_URL: ${VITE_POKEAPI_URL}
+    image: pokedex-app:latest
+    container_name: pokedex-app
+    ports:
+      - "8080:80"
+    restart: unless-stopped

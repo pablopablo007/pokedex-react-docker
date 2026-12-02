@@ -1,0 +1,30 @@
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.25rem;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+  border-top: 6px solid var(--type-color, #999);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18); }
+.card-id { position: absolute; top: 0.6rem; right: 0.9rem; color: #999; font-weight: 700; }
+.card-img { width: 150px; height: 150px; object-fit: contain; }
+.card-name { margin: 0.5rem 0 0.25rem; text-transform: capitalize; font-size: 1.3rem; }
+.card-types { display: flex; gap: 0.4rem; list-style: none; padding: 0; margin: 0 0 0.75rem; }
+.card-types li {
+  padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.75rem;
+  text-transform: uppercase; color: #fff; background: var(--type-color, #999);
+}
+.card-desc { margin: 0; font-size: 0.9rem; line-height: 1.4; color: #444; text-align: center; }
+
+.type-grass  { --type-color: #4caf50; }
+.type-fire   { --type-color: #f57c00; }
+.type-water  { --type-color: #1e88e5; }
+.type-bug    { --type-color: #8bc34a; }
+.type-normal { --type-color: #9e9e9e; }
+.type-poison { --type-color: #8e24aa; }
+.type-electric { --type-color: #fbc02d; }
